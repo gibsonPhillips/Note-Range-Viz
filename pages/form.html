@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Instrument Range Data Entry</title>
+  <link rel="stylesheet" href="../styles/form.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Add Instrument Range</h1>
+    <p class="sub">Enter scientific pitch notation (e.g. <code>E1</code>, <code>Bb2</code>, <code>F#4</code>) or MIDI numbers (<code>0</code>–<code>127</code>). Middle C = <code>C4</code>.</p>
+
+    <form id="instrument-form" novalidate>
+      <div class="grid">
+        <div class="full">
+          <label for="name">Instrument Name</label>
+          <input id="name" type="text" placeholder="e.g. 5-String Bass" required />
+        </div>
+
+        <div>
+          <label for="pracLow">Practical Range — Low</label>
+          <input id="pracLow" type="text" placeholder="e.g. B0" required />
+        </div>
+        <div>
+          <label for="pracHigh">Practical Range — High</label>
+          <input id="pracHigh" type="text" placeholder="e.g. D4" required />
+        </div>
+
+        <div>
+          <label for="fullLow">Extended Range — Low (optional)</label>
+          <input id="fullLow" type="text" placeholder="Defaults to practical low" />
+        </div>
+        <div>
+          <label for="fullHigh">Extended Range — High (optional)</label>
+          <input id="fullHigh" type="text" placeholder="Defaults to practical high" />
+        </div>
+
+        <div class="full">
+          <label for="colorPicker">Bar Color</label>
+          <div class="color-row">
+            <input id="colorPicker" type="color" value="#d97706" aria-label="Pick bar color" />
+            <input id="colorHex" type="text" value="#d97706" maxlength="7" aria-label="Hex color code" />
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="primary">Add Instrument</button>
+        <button type="button" id="clear-btn">Clear List</button>
+      </div>
+      <div class="error" id="error-msg" role="alert"></div>
+    </form>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong>Saved Instruments (<span id="count">0</span>)</strong>
+        <button type="button" id="copy-btn">Copy JSON</button>
+      </div>
+      <ul class="list" id="item-list"></ul>
+      <pre id="json-out">[]</pre>
+    </div>
+  </div>
+<script src="../scripts/form.js"></script>
+</body>
+</html>

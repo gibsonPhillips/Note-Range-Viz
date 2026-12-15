@@ -1,0 +1,25 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #141210;
+    color: #f3efe8;
+    padding: 24px;
+}
+
+.tick line {
+    stroke: #3a342e;
+}
+
+.tick text {
+    fill: #b5aba0;
+    font-family: ui-monospace, monospace;
+    font-size: 11px;
+}
+
+.domain {
+    display: none;
+}
+
+.label {
+    fill: #f3efe8;
+    font-size: 13px;
+}
