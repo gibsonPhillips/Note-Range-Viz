@@ -1,0 +1,25 @@
+
+
+ul.list li.editing {
+  flex-wrap: wrap;
+}
+.edit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 8px;
+}
+.edit-grid .full {
+  grid-column: 1 / -1;
+}
+.edit-grid input[type="text"],
+.edit-grid input[type="color"] {
+  height: 34px;
+  font-size: 0.85rem;
+}
+.row-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
