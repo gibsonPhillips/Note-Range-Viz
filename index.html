@@ -1,14 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
-  <title>D3 Instrument Range Generator</title>
-  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
-  <link rel="stylesheet" href="index.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Instrument Range Generator</title>
+  <link rel="icon" href="../resources/9029941.png">
+  <link rel="stylesheet" href="./styles/index.css">
 </head>
+
 <body>
-  <div id="chart"></div>
-<script src="index.js"></script>
+  <main class="wrap">
+    <div class="card">
+      <h1>Instrument Range Chart Generator</h1>
+      <p>
+        A lightweight, browser-based tool for building custom musical instrument range charts with
+        <strong>D3.js</strong>. Add your own instruments, compare practical and extended pitch ranges
+        side by side, and keep everything locally in your browser. No accounts or servers required!
+      </p>
+
+      <div class="actions">
+        <a class="btn primary" href="pages/ingest.html">Start making</a>
+        <a class="btn" href="https://github.com/gibsonPhillips/Note-Range-Viz" target="_blank"
+          rel="noopener noreferrer">GitHub</a>
+        <a class="btn" id="email-btn"
+          href="mailto:you@example.com?subject=Instrument%20Range%20Generator%20Question">Email Me</a>
+        <p class="email-status" id="email-status" role="status" aria-live="polite"></p>
+
+      </div>
+    </div>
+
+    <footer>
+      Built with HTML, CSS, Vanilla JS, and D3.js.
+    </footer>
+  </main>
+
+  <script src="scripts/index.js"></script>
 
 </body>
+
 </html>
